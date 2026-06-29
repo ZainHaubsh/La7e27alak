@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">La7e2 7alak</string>
+    <string name="chat_with_shop">Chat with Shop</string>
+    <string name="close_chat">Close Chat</string>
+    <string name="type_a_message">Type a message</string>
+    <string name="send">Send</string>
+    <string name="user_name">user name</string>
+    <string name="email">email</string>
+    <string name="currentpassword">currentpassword</string>
+    <string name="newpassword">newpassword</string>
+    <string name="confirmpassword">confirmpassword</string>
+    <string name="phone">phone</string>
+    <string name="address">address</string>
+    <string name="select_profile_picture">Select Profile Picture</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="profile_edit_page">Profile Edit Page</string>
+    <string name="welcome_customer_name">welcome_customer_name</string>
+    <string name="home">home</string>
+    <string name="setting">setting</string>
+    <string name="user">user</string>
+    <string name="chat">chat</string>
+    <string name="product_name">Product Name</string>
+    <string name="product_description">Product Description</string>
+    <string name="price_0_00">Price: $0.00</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="email_shop_example_com">Email: shop@example.com</string>
+    <string name="phone_123_456_7890">Phone: 123-456-7890</string>
+    <string name="location_example_address">Location: Example Address</string>
+    <string name="website_www_example_com">Website: www.example.com</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="all_products">All Products</string>
+    <string name="submit">Submit</string>
+    <string name="Home">Home</string>
+</resources>

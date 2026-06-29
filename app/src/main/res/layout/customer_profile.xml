@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <TextView
+        android:id="@+id/ProfileHeader"
+        android:layout_width="150dp"
+        android:layout_height="56dp"
+        android:fontFamily="sans-serif"
+        android:text="Profile"
+        android:textColor="#000000"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.532"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.097" />
+
+    <ImageView
+        android:id="@+id/ProfilePagePicture"
+        android:layout_width="189dp"
+        android:layout_height="168dp"
+        android:contentDescription="profile_page_picture"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.072"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.25"
+        app:srcCompat="@drawable/baseline_person_24" />
+
+    <Button
+        android:id="@+id/EditProfileButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#F4D65E"
+        android:text="edit_profile"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.858"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.3" />
+
+    <Button
+        android:id="@+id/FavouritesButton"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#FCDD61"
+        android:text="favourites"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.103"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.853" />
+
+    <Button
+        android:id="@+id/RatingButton"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#FCDD61"
+        android:text="rating"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.938"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.853" />
+
+    <LinearLayout
+        android:layout_width="415dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="691dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/homeIcon"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:contentDescription="homepage_icon"
+            android:src="@drawable/home" />
+
+        <ImageView
+            android:id="@+id/settingsIcon"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:contentDescription="settings"
+            android:src="@drawable/settings" />
+
+        <ImageView
+            android:id="@+id/userIcon"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:contentDescription="user"
+            android:src="@drawable/baseline_person_24" />
+
+        <ImageView
+            android:id="@+id/chattingIcon"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:contentDescription="chatting"
+            android:src="@drawable/chat" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="413dp"
+        android:layout_height="210dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="326dp"
+        android:layout_marginBottom="195dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/UserNameTextProfilePage"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
+
+                android:layout_marginLeft="30dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="user_name"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/UserNameEditTextProfilePage"
+                android:layout_width="220dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:hint="username"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/EmailTextProfilePage"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="30dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="email"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/EmailEditTextProfilePage"
+                android:layout_width="220dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:hint="email"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/PhoneTextProfilePage"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="30dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="phone"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/PhoneEditTextProfilePage"
+                android:layout_width="220dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:hint="phone1"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/AddressTextProfilePage"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="30dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="address"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/AddressEditTextProfilePage"
+                android:layout_width="220dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:hint="address1"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:textSize="24sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
